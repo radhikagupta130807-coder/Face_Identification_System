@@ -1,5 +1,5 @@
 # Face Identification and Classification System (CNN-Based)
-
+### 🚀 Live Demo: [VisionGuard AI Attendance System](https://visionguard-attendance-ai.streamlit.app/)
 ## Project Overview
 A Deep Learning-based Face Identification and Classification system built using Python and OpenCV. The system detects human faces in real time, extracts 128-dimensional CNN face embeddings, and classifies individuals as **Recognized** (with their registered name) or **Unknown** across both **Live Camera Input** and **Uploaded Image Input**.
 
